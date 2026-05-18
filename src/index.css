@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+
+@theme{
+  --color-primar-text: #F3F4F6;
+  --color-primary-bg: #0A0A0A;
+  --text-sans: ui-sans-serif, system-ui, sans-serif;
+}
+
+textarea{
+  &::-webkit-scrollbar{
+    display: none;
+  }
+}
