@@ -7,6 +7,7 @@ import { Inputbox } from "./InputBox"
 import { Wrapper } from "./Wrappper"
 import type { InputType } from "../types/input-types"
 import { Textbox } from "./Textbox"
+import { LiveMetrices } from "./LiveMetrices"
 
 
 
@@ -37,9 +38,7 @@ export const PlayGround = () => {
             <div className="min-h-screen bg-stone-900 rounded-3xl p-4 overflow-auto ">
                 
             </div>
-            <div>
-                Hii
-            </div>
+            <LiveMetrices />
         </div>
     </Wrapper> 
 }
